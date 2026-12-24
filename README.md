@@ -37,6 +37,33 @@ Abra o Claude Code ou o Codex numa pasta do seu computador e cole o pedido do ki
 
 Exemplos prontos: [`kit/exemplos/agencia/saida-exemplo/relatorio-base.md`](kit/exemplos/agencia/saida-exemplo/relatorio-base.md) (Lucro Presumido) e [`kit/exemplos/loja-simples/saida-exemplo/relatorio-base.md`](kit/exemplos/loja-simples/saida-exemplo/relatorio-base.md) (Simples). Todos os dados são fictícios.
 
+## Quanto custa
+
+O guia e o kit são grátis. O caminho mais fácil usa o Claude Code ou o Codex, que vêm com a assinatura paga do Claude ou do ChatGPT: confira o preço no site oficial. O kit não cobra por uso, e quem sabe rodar um programa em Python pode usar sem IA.
+
+- **🧠 IA:** Baixa o kit, ajuda a montar a pasta do cliente e reescreve o relatório em linguagem simples. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Os programas em Python fazem todas as contas e conferem os números do texto. Rodam no seu computador, sem internet e sem gastar IA.
+
+## O que vem no kit
+
+Este kit serve para você, contador, mostrar ao cliente, com os números dele, quanto sobra, como está o caixa e o que a Reforma pode mudar em 2027. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Diagnóstico Reforma + Caixa](kit/diagnostico.py)**: calcula a sobra, o caixa e a CBS e o IBS de 2027 em dois cenários, e lista até 3 prioridades num relatório.
+- **[Reforma Tributária Pronta](kit/reforma_pronta.py)**: aponta falhas de formato e coerência nos códigos fiscais dos itens e monta um plano com prazos.
+- **[Preço certo na Reforma](kit/preco_certo.py)**: calcula, por item, a margem de hoje e a de 2027, o preço mínimo, o preço-alvo e o desconto máximo.
+- **[Painel do Empresário](kit/painel.py)**: resume o mês que fechou: resultado, caixa projetado para 3 meses, alertas e o que fazer.
+- **[Conferidor de números](kit/conferir.py)**: acusa valor em reais, porcentagem ou número com vírgula que a IA escreveu e que não está nos dados calculados.
+- **[Pedidos prontos para a IA](kit/PEDIDO.md)**: traz 4 textos para colar na sua IA, um por kit, do exemplo pronto até a conferência dos números.
+
+**O que vem junto**
+
+- **[Pasta modelo do cliente](kit/modelo)**: traz as planilhas e fichas em branco: resumo do mês, despesas, produtos, fornecedores e contas.
+- **[Exemplo da agência](kit/exemplos/agencia)**: mostra os 4 kits já rodados com dados fictícios de uma empresa do Lucro Presumido.
+- **[Exemplo da loja no Simples](kit/exemplos/loja-simples)**: mostra os 4 kits já rodados com dados fictícios de uma loja do Simples Nacional.
+- **[Testes automáticos](tests)**: confere as contas dos 4 kits nos exemplos e os avisos de erro, útil para quem vai mudar o código.
+
 ---
 
 ## Instalação técnica

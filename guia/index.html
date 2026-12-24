@@ -151,7 +151,7 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <style>
   .hero .wrap.hero2{grid-template-columns:1.05fr .95fr;grid-template-areas:"top f2" "bot f1";column-gap:40px;row-gap:28px;align-items:center}
   .hero2 .h-top{grid-area:top}.hero2 .h-bot{grid-area:bot}.hero2 .f1{grid-area:f1}.hero2 .f2{grid-area:f2}
@@ -210,7 +210,7 @@
 </header>
 <main>
 <section class="resumo" id="resumo"><div class="wrap">
-<span class="chip">Em uma frase</span>
+<span class="kicker chip">Para que serve este kit</span>
 <p><strong>O empresário não pede "consultoria". Ele pede para saber se vai pagar mais imposto e se o caixa aguenta.</strong> Este kit gratuito é para o contador que quer responder isso com os números do próprio cliente. Você junta o que já tem (o resumo mensal de receita, custos, impostos e saldo e, se quiser, despesas e preços), e a sua IA monta um relatório de 2 páginas. Ele diz quanto sobra, como está o caixa, quanto a empresa recolheria de CBS e IBS em 2027 em dois cenários, o efeito do split payment (o imposto descontado na hora em que o cliente paga), o que chamou a atenção e 3 prioridades. A CBS é o imposto federal que substitui o PIS e a Cofins; o IBS vai substituir o ICMS e o ISS aos poucos, e em 2027 é só 0,1% de teste, com o ICMS e o ISS ainda valendo. Precisa de um computador e de uma IA como o Claude Code ou o Codex. Não é produto oficial e não substitui a sua análise técnica (<a href="#base">veja as fontes</a>).</p>
 </div></section>
 <section id="explicado"><div class="wrap">
@@ -280,6 +280,54 @@
 <li><strong>Não manda nada ao cliente.</strong> Você revisa e apresenta.</li>
 </ul></div>
 </div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são grátis. O caminho mais fácil usa o Claude Code ou o Codex, que vêm com a assinatura paga do Claude ou do ChatGPT: confira o preço no site oficial. O kit não cobra por uso, e quem sabe rodar um programa em Python pode usar sem IA.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Baixa o kit, ajuda a montar a pasta do cliente e reescreve o relatório em linguagem simples. Isso gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Os programas em Python fazem todas as contas e conferem os números do texto. Rodam no seu computador, sem internet e sem gastar IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Colar o pedido do kit na sua IA, que baixa tudo e roda o exemplo</td><td data-l="Quem faz">🧠 IA da sua assinatura</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Montar a pasta do cliente com os dados que você já tem</td><td data-l="Quem faz">🧠 IA, com as suas respostas</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Calcular caixa, margem e CBS/IBS de 2027 e gerar o relatório base</td><td data-l="Quem faz">⚙️ Programa no computador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Reescrever o relatório em linguagem simples, sem mudar os números</td><td data-l="Quem faz">🧠 IA da sua assinatura</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Conferir se os números do texto vieram dos dados</td><td data-l="Quem faz">⚙️ Programa no computador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Revisar as premissas e falar com o cliente</td><td data-l="Quem faz">🙋 Você, contador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">O kit não tem variável de modelo: vale o que estiver aberto no Claude Code ou no Codex. Cada cliente novo e cada texto refeito gastam mais do limite do plano.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você, contador, mostrar ao cliente, com os números dele, quanto sobra, como está o caixa e o que a Reforma pode mudar em 2027. Para isso, você recebe tudo o que está na lista abaixo. É grátis e fica numa pasta do seu computador; precisa de Python 3.9 ou mais novo e de uma IA como o Claude Code ou o Codex.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Diagnóstico Reforma + Caixa</strong><span>calcula a sobra, o caixa e a CBS e o IBS de 2027 em dois cenários, e lista até 3 prioridades num relatório.</span></div></li>
+<li><div><strong>Reforma Tributária Pronta</strong><span>aponta falhas de formato e coerência nos códigos fiscais dos itens e monta um plano com prazos.</span></div></li>
+<li><div><strong>Preço certo na Reforma</strong><span>calcula, por item, a margem de hoje e a de 2027, o preço mínimo, o preço-alvo e o desconto máximo.</span></div></li>
+<li><div><strong>Painel do Empresário</strong><span>resume o mês que fechou: resultado, caixa projetado para 3 meses, alertas e o que fazer.</span></div></li>
+<li><div><strong>Conferidor de números</strong><span>acusa valor em reais, porcentagem ou número com vírgula que a IA escreveu e que não está nos dados calculados.</span></div></li>
+<li><div><strong>Pedidos prontos para a IA</strong><span>traz 4 textos para colar na sua IA, um por kit, do exemplo pronto até a conferência dos números.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Pasta modelo do cliente</strong><span>traz as planilhas e fichas em branco: resumo do mês, despesas, produtos, fornecedores e contas.</span></div></li>
+<li><div><strong>Exemplo da agência</strong><span>mostra os 4 kits já rodados com dados fictícios de uma empresa do Lucro Presumido.</span></div></li>
+<li><div><strong>Exemplo da loja no Simples</strong><span>mostra os 4 kits já rodados com dados fictícios de uma loja do Simples Nacional.</span></div></li>
+<li><div><strong>Testes automáticos</strong><span>confere as contas dos 4 kits nos exemplos e os avisos de erro, útil para quem vai mudar o código.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap">
 <span class="chip">Como começar</span>
 <h2>Peça para a sua IA <span class="amb">montar o primeiro</span></h2>

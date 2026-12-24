@@ -37,6 +37,33 @@ Abra Claude Code o Codex en una carpeta de su computadora y pegue el pedido del 
 
 Ejemplos listos: [`kit/exemplos/agencia/saida-exemplo/relatorio-base.md`](kit/exemplos/agencia/saida-exemplo/relatorio-base.md) (Lucro Presumido) y [`kit/exemplos/loja-simples/saida-exemplo/relatorio-base.md`](kit/exemplos/loja-simples/saida-exemplo/relatorio-base.md) (Simples). Todos los datos son ficticios.
 
+## Cuánto cuesta
+
+La guía y el kit son gratis. El camino más fácil usa Claude Code o Codex, que vienen con la suscripción de pago de Claude o de ChatGPT: revisa el precio en el sitio oficial. El kit no cobra por uso, y quien sabe ejecutar un programa en Python puede usarlo sin IA.
+
+- **🧠 IA:** Descarga el kit, ayuda a armar la carpeta del cliente y reescribe el informe en lenguaje sencillo. Esto consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** Los programas en Python hacen todos los cálculos y verifican los números del texto. Se ejecutan en tu computadora, sin internet y sin gastar IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a mostrarle al cliente, como contador y con sus propios números, cuánto sobra, cómo está el flujo de caja y qué puede cambiar la Reforma en 2027. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Diagnóstico Reforma + Flujo de Caja](kit/diagnostico.py)**: calcula cuánto sobra, el flujo de caja y la CBS y el IBS de 2027 en dos escenarios, y enumera hasta 3 prioridades en un informe.
+- **[Reforma Tributaria Lista](kit/reforma_pronta.py)**: señala fallas de formato y coherencia en los códigos fiscales de los ítems y arma un plan con plazos.
+- **[Precio correcto en la Reforma](kit/preco_certo.py)**: calcula, por ítem, el margen de hoy y el de 2027, el precio mínimo, el precio objetivo y el descuento máximo.
+- **[Panel del Empresario](kit/painel.py)**: resume el mes que cerró: resultado, flujo de caja proyectado a 3 meses, alertas y qué hacer.
+- **[Verificador de números](kit/conferir.py)**: detecta valores en reales, porcentajes o números con coma que la IA escribió y que no están en los datos calculados.
+- **[Pedidos listos para la IA (en portugués)](kit/PEDIDO.md)**: trae 4 textos para pegar en tu IA, uno por kit, desde el ejemplo listo hasta la verificación de los números.
+
+**Lo que viene incluido**
+
+- **[Carpeta modelo del cliente](kit/modelo)**: trae las planillas y fichas en blanco: resumen del mes, gastos, productos, proveedores y cuentas.
+- **[Ejemplo de la agencia](kit/exemplos/agencia)**: muestra los 4 kits ya ejecutados con datos ficticios de una empresa del Lucro Presumido.
+- **[Ejemplo de la tienda en el Simples](kit/exemplos/loja-simples)**: muestra los 4 kits ya ejecutados con datos ficticios de una tienda del Simples Nacional.
+- **[Pruebas automáticas](tests)**: verifica los cálculos de los 4 kits en los ejemplos y los avisos de error, útil para quien va a modificar el código.
+
 ---
 
 ## Instalación técnica

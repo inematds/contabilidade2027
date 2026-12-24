@@ -151,7 +151,7 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <style>
   .hero .wrap.hero2{grid-template-columns:1.05fr .95fr;grid-template-areas:"top f2" "bot f1";column-gap:40px;row-gap:28px;align-items:center}
   .hero2 .h-top{grid-area:top}.hero2 .h-bot{grid-area:bot}.hero2 .f1{grid-area:f1}.hero2 .f2{grid-area:f2}
@@ -210,7 +210,7 @@
 </header>
 <main>
 <section class="resumo" id="resumo"><div class="wrap">
-<span class="chip">In one sentence</span>
+<span class="kicker chip">What this kit is for</span>
 <p><strong>Business owners don’t ask for “consulting.” They want to know if they’ll pay more tax and whether their cash flow can handle it.</strong> This free kit is for accountants who want to answer that with their own client's numbers. You gather what you already have (the monthly summary of revenue, costs, taxes, and balance and, if you want, expenses and prices), and your AI builds a 2-page report. It tells you how much is left over, how cash flow looks, how much CBS and IBS the company would pay in 2027 under two scenarios, the effect of split payment (the tax withheld at the moment the customer pays), what stood out, and 3 priorities. CBS is the federal tax that replaces PIS and Cofins; IBS will gradually replace ICMS and ISS, and in 2027 it is only a 0.1% test rate, with ICMS and ISS still in effect. You need a computer and an AI such as Claude Code or Codex. It is not an official product and does not replace your technical analysis (<a href="#base">see the sources</a>).</p>
 </div></section>
 <section id="explicado"><div class="wrap">
@@ -280,6 +280,54 @@
 <li><strong>It doesn’t send anything to the client.</strong> You review and present it.</li>
 </ul></div>
 </div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free. The easiest path uses Claude Code or Codex, which come with a paid Claude or ChatGPT subscription: check the price on the official website. The kit does not charge per use, and anyone who knows how to run a Python program can use it without AI.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>It downloads the kit, helps set up the client folder, and rewrites the report in plain language. This uses up your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The Python programs do all the math and check the numbers in the text. They run on your computer, with no internet and without using any AI.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Paste the kit prompt into your AI, which downloads everything and runs the example</td><td data-l="Who does it">🧠 Your subscription's AI</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Set up the client folder with the data you already have</td><td data-l="Who does it">🧠 AI, with your answers</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Calculate cash flow, margin, and 2027 CBS/IBS and generate the base report</td><td data-l="Who does it">⚙️ Program on your computer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Rewrite the report in plain language, without changing the numbers</td><td data-l="Who does it">🧠 Your subscription's AI</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Check that the numbers in the text came from the data</td><td data-l="Who does it">⚙️ Program on your computer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Review the assumptions and talk to the client</td><td data-l="Who does it">🙋 You, the accountant</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+</table></div>
+<p class="cu-n">The kit has no model setting: it uses whatever is open in Claude Code or Codex. Each new client and each rewritten text uses more of your plan's limit.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you show your client, as their accountant and with their own numbers, how much is left over, how cash flow looks, and what the Tax Reform could change in 2027. You get everything in the list below. It's free and lives in a folder on your computer; it requires Python 3.9 or newer and an AI such as Claude Code or Codex.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Tax Reform + Cash Flow Diagnostic</strong><span>calculates what's left over, cash flow, and the CBS and IBS for 2027 under two scenarios, and lists up to 3 priorities in a report.</span></div></li>
+<li><div><strong>Tax Reform Ready</strong><span>flags format and consistency errors in the items' tax codes and builds a plan with deadlines.</span></div></li>
+<li><div><strong>Right Price Under the Reform</strong><span>calculates, for each item, today's margin and the 2027 margin, the minimum price, the target price, and the maximum discount.</span></div></li>
+<li><div><strong>Business Owner's Dashboard</strong><span>summarizes the month that just closed: results, projected cash flow for 3 months, alerts, and what to do.</span></div></li>
+<li><div><strong>Number Checker</strong><span>flags any amount in reais, percentage, or decimal number that the AI wrote and that isn't in the calculated data.</span></div></li>
+<li><div><strong>Ready-Made Prompts for the AI (in Portuguese)</strong><span>includes 4 texts to paste into your AI, one per kit, from the ready-made example to the number check.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Client template folder</strong><span>includes the blank spreadsheets and forms: monthly summary, expenses, products, suppliers, and accounts.</span></div></li>
+<li><div><strong>Agency example</strong><span>shows the 4 kits already run with fictional data from a company under Lucro Presumido.</span></div></li>
+<li><div><strong>Simples store example</strong><span>shows the 4 kits already run with fictional data from a store under Simples Nacional.</span></div></li>
+<li><div><strong>Automated tests</strong><span>check the math of the 4 kits against the examples and the error messages, useful for anyone who plans to change the code.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap">
 <span class="chip">How to get started</span>
 <h2>Ask your AI <span class="amb">build the first one</span></h2>

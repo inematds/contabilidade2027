@@ -37,6 +37,33 @@ Open Claude Code or Codex in a folder on your computer and paste the request for
 
 Ready-made examples: [`kit/exemplos/agencia/saida-exemplo/relatorio-base.md`](kit/exemplos/agencia/saida-exemplo/relatorio-base.md) (Lucro Presumido) and [`kit/exemplos/loja-simples/saida-exemplo/relatorio-base.md`](kit/exemplos/loja-simples/saida-exemplo/relatorio-base.md) (Simples). All data is fictional.
 
+## How much it costs
+
+The guide and the kit are free. The easiest path uses Claude Code or Codex, which come with a paid Claude or ChatGPT subscription: check the price on the official website. The kit does not charge per use, and anyone who knows how to run a Python program can use it without AI.
+
+- **🧠 AI:** It downloads the kit, helps set up the client folder, and rewrites the report in plain language. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The Python programs do all the math and check the numbers in the text. They run on your computer, with no internet and without using any AI.
+
+## What’s in the kit
+
+This kit helps you show your client, as their accountant and with their own numbers, how much is left over, how cash flow looks, and what the Tax Reform could change in 2027. Here’s what you get:
+
+**The main pieces**
+
+- **[Tax Reform + Cash Flow Diagnostic](kit/diagnostico.py)**: calculates what's left over, cash flow, and the CBS and IBS for 2027 under two scenarios, and lists up to 3 priorities in a report.
+- **[Tax Reform Ready](kit/reforma_pronta.py)**: flags format and consistency errors in the items' tax codes and builds a plan with deadlines.
+- **[Right Price Under the Reform](kit/preco_certo.py)**: calculates, for each item, today's margin and the 2027 margin, the minimum price, the target price, and the maximum discount.
+- **[Business Owner's Dashboard](kit/painel.py)**: summarizes the month that just closed: results, projected cash flow for 3 months, alerts, and what to do.
+- **[Number Checker](kit/conferir.py)**: flags any amount in reais, percentage, or decimal number that the AI wrote and that isn't in the calculated data.
+- **[Ready-Made Prompts for the AI (in Portuguese)](kit/PEDIDO.md)**: includes 4 texts to paste into your AI, one per kit, from the ready-made example to the number check.
+
+**What comes with it**
+
+- **[Client template folder](kit/modelo)**: includes the blank spreadsheets and forms: monthly summary, expenses, products, suppliers, and accounts.
+- **[Agency example](kit/exemplos/agencia)**: shows the 4 kits already run with fictional data from a company under Lucro Presumido.
+- **[Simples store example](kit/exemplos/loja-simples)**: shows the 4 kits already run with fictional data from a store under Simples Nacional.
+- **[Automated tests](tests)**: check the math of the 4 kits against the examples and the error messages, useful for anyone who plans to change the code.
+
 ---
 
 ## Technical installation
